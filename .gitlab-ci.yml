@@ -76,7 +76,7 @@ lint:
 
 lint:shell:
   stage: lint
-  image: koalaman/shellcheck-alpine:v0.11.0
+  image: koalaman/shellcheck-alpine:v0.12.0
   interruptible: true
   before_script: []
   script:
